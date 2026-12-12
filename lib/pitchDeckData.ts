@@ -217,233 +217,201 @@ export const EXACT_9_SLIDES: SlideData[] = [
 ];
 
 // =====================================================================
-// 2. ELEVEN (11) SLIDES DECK — Mapped to /full-plan
-// Source: Setthi_Pitch_Deck_11_Slides_Business_Simplified.pdf / pptx / key
+// 2. THIRTEEN (13) SLIDES DECK — Mapped to /full-plan
+// Source: Setthi-Pitch-Deck.pdf
 // =====================================================================
-export const EXACT_11_SLIDES: SlideData[] = [
+export const EXACT_13_SLIDES: SlideData[] = [
   {
     id: 1,
     image: "/decks/slides-full/slide-1.png",
-    category: "SETTHI / PITCH DECK",
-    title: "Your money. Finally, answers.",
-    subtitle: "The personal finance assistant that speaks plain English.",
-    badge: "01 / 11",
-    highlight: "WEB VALIDATED  ·  MOBILE NEXT",
+    category: "SETTHI · PRE-SEED",
+    title: "Personal Finance AI",
+    subtitle: "Ask one question. Get a clear picture of your money.",
+    badge: "01 / 13",
     bullets: [
-      "User asks: 'How much did I spend on groceries?'",
-      "Setthi AI replies: 'You spent ₹2,646 on groceries across 36 transactions.'",
-      "A smart conversational finance companion, not an intimidating spreadsheet."
-    ],
-    metrics: [
-      { value: "Plain English", label: "No banking jargon or spreadsheet stress" },
-      { value: "Conversational", label: "Instant answers to direct money questions" },
-      { value: "Mobile Next", label: "Validated on web, scaling to everyday mobile" }
-    ],
-    keyTakeaway: "Illustrative product view based on setthi.in"
+      "SETTHI · PRE-SEED",
+      "Personal Finance AI",
+      "Ask one question. Get a clear picture of your money."
+    ]
   },
   {
     id: 2,
     image: "/decks/slides-full/slide-2.png",
     category: "THE PROBLEM",
-    title: "Too many apps. Too many statements. No clear picture.",
-    subtitle: "Bank accounts, credit cards and UPI apps each show a piece of the story. Understanding your money means switching platforms and reading lengthy statements.",
-    badge: "02 / 11",
+    title: "Every day: money scattered.",
+    subtitle: "UPI. Cards. Bank statements. Emails. Bills.",
+    badge: "02 / 13",
     bullets: [
-      "01 • Accounts across multiple apps: Bank accounts, credit cards, and UPI apps each show only fragmented data.",
-      "02 • Long, boring bank statements: Cryptic reference codes and dense PDF pages make auditing exhausting.",
-      "03 • No quick answer to where money went: Users finish every month feeling anxious and in the dark."
-    ],
-    columns: [
-      { title: "01. Fragmented Accounts", desc: "Siloed across 3+ banking and UPI apps" },
-      { title: "02. Inscrutable Statements", desc: "Dense transaction codes with zero context" },
-      { title: "03. The Black Hole", desc: "No quick answer to where money actually went" }
-    ],
-    keyTakeaway: "Finances feel fragmented, stressful, and impossible to track with existing tools."
+      "UPI apps: PhonePe · Google Pay · Paytm",
+      "Bank accounts: Bank apps · statements · PDFs",
+      "Credit & debit cards: Card apps · bills · EMIs",
+      "Email & SMS: Alerts · receipts · SMS"
+    ]
   },
   {
     id: 3,
     image: "/decks/slides-full/slide-3.png",
-    category: "OUR SOLUTION",
-    title: "Ask your money. Get a clear answer.",
-    subtitle: "Setthi makes financial information useful through a simple conversation.",
-    badge: "03 / 11",
-    highlight: "A CONVERSATION, NOT A DASHBOARD",
+    category: "FOUNDER STORY",
+    title: "One day, I saw the missing piece.",
+    subtitle: "Santosh Patil · Founder",
+    badge: "03 / 13",
     bullets: [
-      "User asks: “How much on groceries?”",
-      "Setthi answers: ₹2,646 spent on groceries across 36 transactions.",
-      "3-Step Core Loop: ASK → UNDERSTAND → DECIDE.",
-      "Transforms raw statements into immediate, compassionate clarity."
-    ],
-    metrics: [
-      { value: "Ask", label: "Natural language questions" },
-      { value: "Understand", label: "Immediate categorical breakdown" },
-      { value: "Decide", label: "Confidently choose what comes next" }
-    ],
-    keyTakeaway: "Replacing complex dashboards with an honest, conversational guide."
+      "Santosh Patil · Founder",
+      "Built & sold Godseye, an AEO/GEO agent for businesses (Solo).",
+      "Built Financial Intelligence tools for CFOs.",
+      "While building finance tools for CFOs and accountants, I saw that everyday people still had to piece together records scattered across apps. I set out to bring those records into one clear answer."
+    ]
   },
   {
     id: 4,
     image: "/decks/slides-full/slide-4.png",
-    category: "THE PRODUCT & FEATURES",
-    title: "Clear answers today. Better choices tomorrow.",
-    subtitle: "From day-to-day transaction clarity to budget-aware life planning.",
-    badge: "04 / 11",
+    category: "OUR SOLUTION",
+    title: "Setthi",
+    subtitle: "Setthi is a personal finance assistant that brings your financial records together so you can understand and manage your money.",
+    badge: "04 / 13",
     bullets: [
-      "01 • Understand spending: 'Where did my money go?'",
-      "02 • Stay ahead of bills: 'What payments are coming up?'",
-      "03 • Know what fits the budget: 'Can I afford this?'",
-      "NEXT & BEYOND: Plan around your budget — Explore financial choices, trips, entertainment, and experiences. Setthi explains the options. The final decision is always yours."
-    ],
-    columns: [
-      { title: "01. Spending Clarity", desc: "Instant categorization of all transactions" },
-      { title: "02. Upcoming Bills", desc: "Never get surprised by recurring deductions" },
-      { title: "03. Safe-To-Spend", desc: "Instant confirmation on whether a purchase fits" }
-    ],
-    keyTakeaway: "Start with understanding daily cash flow; expand into budget-aware lifestyle planning."
+      "Connect accounts: UPI · Bank accounts · Cards · Statements · Email",
+      "Ask a question: Ask about purchases, bills, spending and balances in everyday language.",
+      "Get an answer: See totals and spending patterns across your connected financial records."
+    ]
   },
   {
     id: 5,
     image: "/decks/slides-full/slide-5.png",
-    category: "MARKET SIZE",
-    title: "India already moves money digitally. Now it needs money guidance.",
-    subtitle: "UPI revolutionized how India pays. Setthi revolutionizes how India understands.",
-    badge: "05 / 11",
-    highlight: "55.49 Crore UPI Users Onboarded in India (June 2026)",
+    category: "DEMO",
+    title: "Demo",
+    subtitle: "One question. One answer from the Setthi pilot.",
+    badge: "05 / 13",
     bullets: [
-      "PAY: UPI made payments effortless and ubiquitous across India.",
-      "UNDERSTAND: Setthi explains money in plain, conversational English.",
-      "DECIDE: People confidently choose what comes next.",
-      "Audience Indicator: 55.49 Cr users moving money daily with zero built-in financial guidance."
-    ],
-    metrics: [
-      { value: "55.49 Cr", label: "UPI Users Onboarded in India" },
-      { value: "14.8B+", label: "Monthly Digital Transactions" },
-      { value: "Massive", label: "Untapped Market for Money Guidance" }
-    ],
-    sourceCitation: "Source: Ministry of Finance / NPCI, Lok Sabha reply, 20 Jul 2026 · pib.gov.in/PressReleasePage.aspx?PRID=2286608"
+      "Ask: “How much did I spend on food?”",
+      "Answer: “4,328.27 across 37 transactions…”",
+      "Sources: UPI · Cards · Email · Statements"
+    ]
   },
   {
     id: 6,
     image: "/decks/slides-full/slide-6.png",
-    category: "TRACTION & MOBILE NEXT",
-    title: "Validated on web. Built for everyday use.",
-    subtitle: "Early web pilot confirms high engagement and sticky daily habits.",
-    badge: "06 / 11",
+    category: "TRACTION",
+    title: "972 pilot users. 1,272 patterns found.",
+    subtitle: "Early web pilot validated strong daily usage and 4-week retention.",
+    badge: "06 / 13",
     bullets: [
-      "01 • Proved the need: 972 people explored Setthi on web during the initial pilot.",
-      "02 • High Daily Retention: 51% of web users are daily active (≈496 DAUs).",
-      "03 • High Conversation Depth: ~3 AI financial questions asked per active user every day.",
-      "WEB → MOBILE: Transitioning from web exploration to a lightning-fast daily mobile habit."
+      "972 Pilot users · September 2026",
+      "51% active daily",
+      "~3 questions per active user / day",
+      "49% returned after four weeks"
     ],
     metrics: [
-      { value: "972", label: "Total Web Pilot Users" },
-      { value: "≈496", label: "Daily Active Users (51% DAU)" },
-      { value: "~3", label: "Questions / Active User / Day" }
-    ],
-    keyTakeaway: "51% DAU/MAU ratio confirms organic utility and frequent return visits."
+      { value: "972", label: "Pilot users · September 2026" },
+      { value: "51%", label: "active daily" },
+      { value: "~3", label: "questions per active user / day" },
+      { value: "49%", label: "returned after four weeks" }
+    ]
   },
   {
     id: 7,
     image: "/decks/slides-full/slide-7.png",
-    category: "COMPETITION & OUR ADVANTAGE",
-    title: "Fold starts with a dashboard. Setthi starts with a question.",
-    subtitle: "Contrasting traditional dashboard tracking against conversational intelligence.",
-    badge: "07 / 11",
+    category: "WHY NOW?",
+    title: "Why now?",
+    subtitle: "Online payments and UPI made spending easy and frictionless. Managing money did not.",
+    badge: "07 / 13",
+    highlight: "Convenience is the new expectation.",
     bullets: [
-      "FOLD (Dashboard-First): Tracks balances, activity, and financial health. Pushes charts and numbers.",
-      "SETTHI (Assistant-First): Understand spending, explore choices, and plan within a budget.",
-      "THE PARADIGM SHIFT: Fold starts with a screen full of numbers. Setthi starts with what is on your mind.",
-      "OUR EDGE: Personal guidance across decisions — with the user always in control (UNDERSTAND → EXPLORE → PLAN)."
-    ],
-    columns: [
-      { title: "Fold: Dashboard-First", desc: "1L+ downloads. Tracks balances & charts." },
-      { title: "Setthi: Assistant-First", desc: "Conversational guidance across financial choices." },
-      { title: "Our Edge", desc: "User remains in complete control with zero overwhelm." }
-    ],
-    keyTakeaway: "People don't want to manage another dashboard; they want a friend who knows their numbers."
+      "People have less patience for friction. A convenient, effortless experience is easier to adopt, and can become part of a daily habit.",
+      "UPI + cards: UPI. Cards. Multiple bank accounts.",
+      "One more app: Every source keeps its own history.",
+      "Same question: Still no single view of your spending."
+    ]
   },
   {
     id: 8,
     image: "/decks/slides-full/slide-8.png",
-    category: "BUSINESS MODEL · PLANNED",
-    title: "We turn users’ spending patterns into a private distribution engine for businesses.",
-    subtitle: "A privacy-first flywheel aligning consumer savings with high-intent commerce.",
-    badge: "08 / 11",
-    highlight: "PRIVACY FIRST: Businesses never see individual transactions or identities.",
+    category: "COMPETITION",
+    title: "From tracking money to managing it consciously.",
+    subtitle: "Other apps show you your money. Setthi helps you understand and manage it.",
+    badge: "08 / 13",
     bullets: [
-      "WHAT WE LEARN: With user permission, the categories people spend in and their purchasing habits.",
-      "HOW IT WORKS: Setthi helps businesses reach people already interested in what they sell.",
-      "HOW WE EARN: Businesses pay Setthi for relevant reach and verified purchase distribution.",
-      "ONE ENGINE. MANY CATEGORIES: Shopping (product launches), Entertainment (tickets & experiences), Travel (stays & bookings)."
-    ],
-    metrics: [
-      { value: "Shopping", label: "Relevant product launches" },
-      { value: "Entertainment", label: "Curated experiences & tickets" },
-      { value: "Travel", label: "Budget-aware bookings & stays" }
-    ],
-    keyTakeaway: "Businesses pay Setthi for relevant reach without compromising user privacy."
+      "View transaction history: Bank apps, Fold, Setthi",
+      "View finances in a dashboard: Fold",
+      "Ask questions about money: Fold, Setthi",
+      "Track spending across accounts: Setthi",
+      "Understand spending habits: Setthi",
+      "Manage money more consciously: Setthi"
+    ]
   },
   {
     id: 9,
     image: "/decks/slides-full/slide-9.png",
-    category: "CUSTOMER ACQUISITION",
-    title: "Build something people want to talk about.",
-    subtitle: "The product earns attention. A simple reward helps it spread.",
-    badge: "09 / 11",
+    category: "VISION",
+    title: "Start with money. Grow into an assistant for everyday life.",
+    subtitle: "A finance-first starting point.",
+    badge: "09 / 13",
     bullets: [
-      "01 • FREEMIUM: Start completely free, with clear and generous AI usage limits.",
-      "02 • REFERRALS: Invite a friend and earn 7 days of bonus AI credits within limits.",
-      "03 • SPENDING ARCHETYPES: A viral, shareable 'money personality' card engineered for Instagram Stories.",
-      "CONCEPT: 'Weekend Explorer (Fun · Travel)' archetype card — shared only by choice, never showing balances or private transactions."
+      "Manage money: Understand spending, track patterns and make more informed financial decisions.",
+      "Discover places: Find restaurants, events and experiences with recommendations shaped by your interests and spending patterns.",
+      "Everyday assistance: Over time, extend beyond finance to help with more everyday questions and decisions.",
+      "“Find a great café near Indiranagar for Saturday afternoon.”"
     ],
-    columns: [
-      { title: "01. Freemium", desc: "Effortless sign-up with generous free usage" },
-      { title: "02. Referral Loops", desc: "Earn AI credits by onboarding friends" },
-      { title: "03. Story Archetypes", desc: "Viral social proof without exposing private data" }
-    ],
-    keyTakeaway: "Organic referral loops and social shareability keep CAC near zero."
+    keyTakeaway: "Setthi starts by understanding your financial life. That context can make everyday discovery more useful, and over time, help Setthi become an assistant for much more than finance."
   },
   {
     id: 10,
     image: "/decks/slides-full/slide-10.png",
-    category: "MVP COSTS & LAUNCH TARGET",
-    title: "₹8 per active day. 10,000 users: launch target.",
-    subtitle: "Highly capital-efficient unit economics built for rapid consumer scale.",
-    badge: "10 / 11",
-    highlight: "MVP Cost: ₹8 per active user/day (₹5 AI reasoning + ₹3 server & database)",
+    category: "BUSINESS MODEL",
+    title: "Business model",
+    subtitle: "Businesses pay to reach relevant audiences. They never see identities or individual purchases.",
+    badge: "10 / 13",
     bullets: [
-      "Assumes around 3 AI questions per active user each day.",
-      "Mobile Launch Target: 10,000 sign-ups in 40 days.",
-      "30-Day Cost Scenarios: 10% active (1k users) = ₹2.4 Lakh | 30% active (3k users) = ₹7.2 Lakh.",
-      "Cost Optimization: Infrastructure costs drop significantly with scale through optimized smaller models and caching."
+      "1. A business creates an offer.",
+      "2. Setthi matches it to relevant user interests and spending patterns.",
+      "3. The user discovers a relevant place or experience.",
+      "Businesses already pay for customer discovery: ₹4–₹50 per click on Meta, ₹5–₹25 on Google and 18–30% on Zomato."
     ],
     metrics: [
-      { value: "₹8", label: "MVP Cost per Active User/Day" },
-      { value: "10,000", label: "Sign-up Target in 40 Days" },
-      { value: "₹2.4L - ₹7.2L", label: "30-Day Launch Cost Range" }
-    ],
-    sourceCitation: "Assumes around 3 AI questions per active user each day. Target is not achieved traction; pricing tests follow launch."
+      { value: "₹2.67", label: "Cost per question" },
+      { value: "₹240", label: "Monthly cost per daily active user" },
+      { value: "₹180–300", label: "Projected monthly revenue per user at ₹30–₹50 per click" }
+    ]
   },
   {
     id: 11,
     image: "/decks/slides-full/slide-11.png",
-    category: "VISION & SUMMARY",
-    title: "Spending patterns are the advantage. Distribution is the power.",
-    subtitle: "Setthi begins by helping people understand money. Next, it helps them weigh choices and plan within their budget. For businesses, that becomes a privacy-first way to reach interested buyers across categories.",
-    badge: "11 / 11",
-    highlight: "setthi.in  ·  WEB VALIDATED  ·  MOBILE NEXT",
+    category: "CUSTOMER ACQUISITION",
+    title: "Customer acquisition",
+    subtitle: "Employers, waitlist demand, and discovery-led growth.",
+    badge: "11 / 13",
     bullets: [
-      "Understand: Transform cryptic statements into plain English conversational answers.",
-      "Plan: Weigh financial choices, trips, entertainment, and lifestyle within actual budgets.",
-      "Distribution: A privacy-preserving bridge connecting consumers with relevant businesses.",
-      "Join us in building the financial companion for India's digital generation."
+      "Employers: 7 in discussion · 4,500 employees — Start with employees who use UPI and cards.",
+      "Waitlist: 1,223 people waiting — Turn interest into mobile sign-ups.",
+      "Discovery-led: Relevant places · useful recommendations — Help people discover Setthi through useful, personalised recommendations."
+    ]
+  },
+  {
+    id: 12,
+    image: "/decks/slides-full/slide-12.png",
+    category: "OUR ASK",
+    title: "Our ask: $100K.",
+    subtitle: "SAFE · $3M valuation cap",
+    badge: "12 / 13",
+    bullets: [
+      "1. Product adoption: Launch mobile and grow towards 10,000 sign-ups.",
+      "2. Repeat use: Measure daily activity, retention and repeat engagement.",
+      "3. Revenue validation: Test whether businesses pay for relevant offers."
     ],
-    metrics: [
-      { value: "setthi.in", label: "Live Web Companion" },
-      { value: "Mobile Next", label: "Production iOS & Android" },
-      { value: "Privacy-First", label: "Zero Compromise on User Data" }
-    ],
-    keyTakeaway: "Spending patterns are the advantage. Distribution is the power."
+    keyTakeaway: "Success means proving people return to manage their money, use discovery and that businesses will pay to reach relevant audiences."
+  },
+  {
+    id: 13,
+    image: "/decks/slides-full/slide-13.png",
+    category: "CLOSING",
+    title: "Let's build it together.",
+    subtitle: "Raising $100K SAFE · $3M valuation cap",
+    badge: "13 / 13",
+    bullets: [
+      "Raising $100K SAFE",
+      "$3M valuation cap",
+      "setthi.in · Bengaluru, India"
+    ]
   }
 ];
 
@@ -462,23 +430,23 @@ export const PLAN_DECK_CONFIG: DeckConfig = {
   keynoteUrl: "/decks/Setthi_Problem_Updated_Matched_Slides.key",
   pptxUrl: "/decks/Setthi_Problem_Updated_Matched_Slides.pptx",
   alternateUrl: "/full-plan",
-  alternateLabel: "11-Slide Full Plan →",
+  alternateLabel: "13-Slide Full Plan →",
   slides: EXACT_9_SLIDES
 };
 
-// Mapped to /full-plan (The comprehensive 11-slide deck)
+// Mapped to /full-plan (The comprehensive 13-slide Pre-Seed deck)
 export const FULL_DECK_CONFIG: DeckConfig = {
   id: "full-plan",
-  title: "Setthi — Full Pitch Deck (11 Slides)",
-  subtitle: "Comprehensive 11-Slide Pitch Deck: Problem, Solution, Market Size, Traction, Fold Comparison & Business Model",
-  badge: "11 Slides • Business Simplified",
-  slideCount: 11,
-  pdfUrl: "/decks/Setthi_Pitch_Deck_11_Slides_Business_Simplified.pdf",
-  keynoteUrl: "/decks/Setthi_Pitch_Deck_11_Slides_Business_Simplified.key",
-  pptxUrl: "/decks/Setthi_Pitch_Deck_11_Slides_Business_Simplified.pptx",
+  title: "Setthi — Pre-Seed Pitch Deck (13 Slides)",
+  subtitle: "Personal Finance AI — Ask one question. Get a clear picture of your money.",
+  badge: "13 Slides • Pre-Seed",
+  slideCount: 13,
+  pdfUrl: "/decks/Setthi-Pitch-Deck.pdf",
+  keynoteUrl: "/decks/Setthi-Pitch-Deck.pdf",
+  pptxUrl: "/decks/Setthi-Pitch-Deck.pdf",
   alternateUrl: "/plan",
   alternateLabel: "← 9-Slide Plan View",
-  slides: EXACT_11_SLIDES
+  slides: EXACT_13_SLIDES
 };
 
 // Backward-compatible alias

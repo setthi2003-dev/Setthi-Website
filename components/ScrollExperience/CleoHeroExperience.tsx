@@ -33,6 +33,44 @@ export default function CleoHeroExperience({
   const [heroSubmitted, setHeroSubmitted] = useState(false);
   const [heroError, setHeroError] = useState<string | null>(null);
 
+  // Morphing waitlist pill: starts as a single "Join waitlist" button,
+  // opens into an email field when clicked.
+  const [isHeroExpanded, setIsHeroExpanded] = useState(false);
+  const [heroPlaceholder, setHeroPlaceholder] = useState("");
+  const heroInputRef = useRef<HTMLInputElement>(null);
+  const heroTriggerRef = useRef<HTMLButtonElement>(null);
+
+  const expandHeroForm = () => {
+    setIsHeroExpanded(true);
+    // Focus synchronously inside the click so mobile keyboards open.
+    heroInputRef.current?.focus({ preventScroll: true });
+  };
+
+  const collapseHeroForm = () => {
+    setIsHeroExpanded(false);
+    setHeroPlaceholder("");
+    setHeroError(null);
+  };
+
+  // Placeholder types itself out once the field has opened
+  useEffect(() => {
+    if (!isHeroExpanded) return;
+    const full = "you@email.com";
+    let i = 0;
+    let typer: ReturnType<typeof setInterval> | undefined;
+    const startDelay = setTimeout(() => {
+      typer = setInterval(() => {
+        i += 1;
+        setHeroPlaceholder(full.slice(0, i));
+        if (i >= full.length && typer) clearInterval(typer);
+      }, 55);
+    }, 420);
+    return () => {
+      clearTimeout(startDelay);
+      if (typer) clearInterval(typer);
+    };
+  }, [isHeroExpanded]);
+
   const handleHeroSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const cleanEmail = heroEmail.trim().toLowerCase();
@@ -216,7 +254,7 @@ export default function CleoHeroExperience({
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            className="flex items-center gap-2 px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-[#0C0C0E]/75 hover:bg-[#0C0C0E]/90 backdrop-blur-xl border border-white/10 text-white font-bold tracking-tight text-sm sm:text-lg shadow-[0_8px_32px_rgba(0,0,0,0.3)] transition-all cursor-pointer active:scale-95"
+            className="flex items-center gap-2 px-1 py-2 sm:py-2.5 text-white font-bold tracking-tight text-sm sm:text-lg drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)] transition-opacity hover:opacity-80 cursor-pointer"
           >
             <span>setthi</span>
           </button>
@@ -257,7 +295,7 @@ export default function CleoHeroExperience({
             onClick={onOpenWaitlist}
             className="flex items-center justify-center px-4 sm:px-6 py-2 sm:py-2.5 rounded-full bg-[#0C0C0E]/80 hover:bg-[#0C0C0E] backdrop-blur-xl border border-white/10 text-white text-xs sm:text-sm font-semibold tracking-tight shadow-[0_8px_32px_rgba(0,0,0,0.3)] transition-all cursor-pointer active:scale-95 whitespace-nowrap"
           >
-            <span>Get early access</span>
+            <span>Join waitlist</span>
           </button>
         </div>
       </header>
@@ -630,27 +668,89 @@ export default function CleoHeroExperience({
               ) : (
                 <form
                   onSubmit={handleHeroSubmit}
-                  className="relative flex items-center justify-between w-full h-[46px] sm:h-[50px] rounded-full bg-white/[0.08] hover:bg-white/[0.12] focus-within:bg-white/[0.15] border border-white/20 focus-within:border-white/40 backdrop-blur-xl transition-all shadow-[0_8px_32px_rgba(0,0,0,0.5)] pl-4 sm:pl-5 pr-1 sm:pr-1.5"
+                  onBlur={(e) => {
+                    // Close again if focus leaves the form with nothing typed
+                    if (!e.currentTarget.contains(e.relatedTarget as Node) && !heroEmail.trim()) {
+                      collapseHeroForm();
+                    }
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === "Escape") {
+                      collapseHeroForm();
+                      heroTriggerRef.current?.focus();
+                    }
+                  }}
+                  className={`group/hero relative h-[46px] sm:h-[50px] rounded-full overflow-hidden border transition-[width,background-color,border-color,box-shadow] duration-[650ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+                    isHeroExpanded
+                      ? "w-full bg-white/[0.08] focus-within:bg-white/[0.12] border-white/20 focus-within:border-white/40 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.5)]"
+                      : "w-[148px] sm:w-[156px] bg-transparent border-transparent shadow-[0_8px_32px_rgba(0,0,0,0.35)]"
+                  }`}
                 >
+                  {/* One-time light sweep when the field opens */}
+                  {isHeroExpanded && (
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-y-0 -left-1/3 w-1/3 bg-gradient-to-r from-transparent via-white/15 to-transparent animate-[hero-sheen_1.1s_ease-out_0.25s_both] motion-reduce:hidden"
+                    />
+                  )}
+
                   <input
+                    ref={heroInputRef}
                     type="email"
                     required
+                    aria-label="Email address"
+                    aria-hidden={!isHeroExpanded}
+                    tabIndex={isHeroExpanded ? 0 : -1}
                     disabled={isHeroSubmitting}
                     value={heroEmail}
                     onChange={(e) => {
                       setHeroEmail(e.target.value);
                       if (heroError) setHeroError(null);
                     }}
-                    placeholder="Enter your email"
-                    className="flex-1 bg-transparent text-white placeholder-white/40 focus:outline-none text-xs sm:text-sm font-sans tracking-tight min-w-0 pr-2"
+                    placeholder={heroPlaceholder}
+                    className={`absolute inset-y-0 left-0 w-full bg-transparent text-white placeholder-white/40 focus:outline-none text-xs sm:text-sm font-sans tracking-tight pl-4 sm:pl-5 pr-[52px] transition-[opacity,transform] ease-out motion-reduce:transition-none ${
+                      isHeroExpanded
+                        ? "opacity-100 translate-x-0 duration-500 delay-200"
+                        : "opacity-0 -translate-x-3 duration-150 pointer-events-none"
+                    }`}
                   />
+
+                  {/* The white pill that shrinks into a round arrow button */}
                   <button
-                    type="submit"
+                    ref={heroTriggerRef}
+                    type={isHeroExpanded ? "submit" : "button"}
+                    onClick={isHeroExpanded ? undefined : expandHeroForm}
                     disabled={isHeroSubmitting}
+                    aria-expanded={isHeroExpanded}
                     aria-label="Join waitlist"
-                    className="shrink-0 h-[36px] sm:h-[38px] px-3 sm:px-4 rounded-full bg-white text-black hover:bg-zinc-200 active:scale-95 transition-all text-xs sm:text-[13px] font-semibold tracking-tight flex items-center justify-center cursor-pointer disabled:opacity-50 shadow-sm whitespace-nowrap"
+                    className={`absolute top-1/2 -translate-y-1/2 rounded-full bg-white text-black hover:bg-zinc-200 active:scale-95 flex items-center justify-center cursor-pointer disabled:opacity-60 transition-[width,height,right,background-color] duration-[650ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+                      isHeroExpanded
+                        ? "right-[5px] sm:right-[6px] w-[36px] h-[36px] sm:w-[38px] sm:h-[38px]"
+                        : "right-0 w-full h-full"
+                    }`}
                   >
-                    <span>{isHeroSubmitting ? "Joining..." : "Join waitlist"}</span>
+                    <span
+                      className={`absolute whitespace-nowrap text-xs sm:text-sm font-semibold tracking-tight transition-all duration-300 ${
+                        isHeroExpanded ? "opacity-0 scale-75 blur-[2px]" : "opacity-100 scale-100 blur-0 delay-150"
+                      }`}
+                    >
+                      Join waitlist
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className={`absolute flex items-center justify-center transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                        isHeroExpanded ? "opacity-100 rotate-0 scale-100 delay-300" : "opacity-0 -rotate-90 scale-50"
+                      }`}
+                    >
+                      {isHeroSubmitting ? (
+                        <span className="w-3.5 h-3.5 rounded-full border-2 border-black/25 border-t-black animate-spin" />
+                      ) : (
+                        <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                          <path d="M5 12h14" />
+                          <path d="m13 6 6 6-6 6" />
+                        </svg>
+                      )}
+                    </span>
                   </button>
                 </form>
               )}
@@ -660,6 +760,10 @@ export default function CleoHeroExperience({
                   {heroError}
                 </p>
               )}
+
+              <p className="text-[11px] sm:text-xs text-white/65 mt-3 font-sans tracking-tight">
+                Validated on web with <span className="text-white font-medium">972 users</span> &amp; <span className="text-emerald-400 font-medium">51% DAU</span> — shifting to mobile next.
+              </p>
             </div>
 
             {/* Subtle, Minimal Scroll Indicator */}
@@ -704,14 +808,14 @@ export default function CleoHeroExperience({
               Personal finance, finally simple.
             </h2>
             <p className="text-xs sm:text-base md:text-lg text-[#52525B] max-w-xl mx-auto mb-6 sm:mb-8 font-sans leading-relaxed text-pretty">
-              Your personal finance assistant that tracks spending, protects upcoming bills, and calculates your daily budget in real time. No manual tracking. No spreadsheets.
+              Your personal finance assistant that tracks spending, protects upcoming bills, and calculates your daily budget in real time, straight from your bank statements.
             </p>
             <button
               type="button"
               onClick={onOpenWaitlist}
               className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-[#0C0C0E] text-white hover:bg-black/90 text-xs sm:text-sm font-semibold tracking-tight shadow-xl transition-all active:scale-95 cursor-pointer"
             >
-              <span>Get early access</span>
+              <span>Join waitlist</span>
               <span className="font-mono text-sm">→</span>
             </button>
           </div>

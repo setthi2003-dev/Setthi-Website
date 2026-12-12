@@ -76,10 +76,9 @@ export default function TaglineReveal({ className = "" }: TaglineRevealProps) {
       className={`w-full py-16 sm:py-28 md:py-32 flex items-center justify-center bg-[#000000] text-center px-4 ${className}`}
     >
       <div className="max-w-[680px] mx-auto space-y-5 sm:space-y-6">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#181818] border border-white/[0.08] text-emerald-400 font-mono text-[11px] sm:text-xs uppercase tracking-wider">
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-          <span>The core promise</span>
-        </div>
+        <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#8A8F98]">
+          The core promise
+        </p>
 
         <h2 className="text-2xl xs:text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-balance leading-snug sm:leading-tight">
           {WORDS.map((word, index) => {
@@ -100,7 +99,7 @@ export default function TaglineReveal({ className = "" }: TaglineRevealProps) {
         </h2>
 
         <p className="text-xs sm:text-sm md:text-base text-[#8A8F98] max-w-lg mx-auto text-pretty leading-relaxed px-2">
-          No manual bookkeeping, no confusing spreadsheets, and no judgment. Just grounded answers from your bank statements.
+          Ask a question and get a straight answer, worked out from your own bank statements.
         </p>
       </div>
     </section>

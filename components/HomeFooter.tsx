@@ -17,10 +17,9 @@ export default function HomeFooter() {
             <p className="text-xs leading-relaxed text-zinc-400 text-pretty">
               The AI money companion that makes personal budgeting conversational, private, and clear.
             </p>
-            <div className="inline-flex items-center gap-2 text-xs text-emerald-400 font-medium px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Built for India • DPDP Act 2023 compliant</span>
-            </div>
+            <p className="text-xs text-zinc-500">
+              Built for India • DPDP Act 2023 compliant
+            </p>
           </div>
 
           {/* Product Links */}

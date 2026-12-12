@@ -16,10 +16,6 @@ export default function TechnicalAndPricing({ onOpenWaitlist }: TechnicalAndPric
       a: "Setthi connects directly to your statement data. Rather than guessing or hallucinating, it calculates exact rupee numbers and dates from your transactions and explains them in plain, clear language.",
     },
     {
-      q: "Why are there no emojis in the replies?",
-      a: "Financial clarity matters. Setthi's answers stream in with simple words, exact dates, and no emojis, so you can read your numbers without clutter.",
-    },
-    {
       q: "Can Setthi move my money or make payments?",
       a: "Never. Setthi can never touch, move, or make payments with your money. It is only an assistant that helps you understand your spending and answer your questions.",
     },
@@ -33,86 +29,77 @@ export default function TechnicalAndPricing({ onOpenWaitlist }: TechnicalAndPric
     },
     {
       q: "Is Setthi really 100% free?",
-      a: "Yes. Setthi is completely free to use. There are no paid tiers, no monthly subscriptions, and no surprise paywalls.",
+      a: "Yes. Every feature is free to use, and there is no paid tier.",
     },
   ];
 
   return (
-    <section id="details" className="relative w-full bg-[#000000] text-[#EDEDED] pt-20 pb-24 sm:pt-28 sm:pb-32 border-t border-white/[0.08]">
-      <div className="w-full max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12 space-y-20 sm:space-y-28">
+    <section id="details" className="relative w-full bg-[#000000] text-[#EDEDED] pt-24 pb-28 sm:pt-32 sm:pb-36 border-t border-white/[0.08]">
+      <div className="w-full max-w-[1100px] mx-auto px-5 sm:px-8 space-y-24 sm:space-y-32">
 
         {/* ========================================================= */}
-        {/* 100% FREE RISK REVERSAL */}
+        {/* WEB PILOT NUMBERS + FREE: the numbers are the design, no cards */}
         {/* ========================================================= */}
-        <div className="p-8 sm:p-12 rounded-3xl bg-[#181818] border border-white/[0.1] flex flex-col md:flex-row items-center justify-between gap-6 shadow-2xl">
-          <div className="space-y-3 text-left">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-mono text-xs">
-              <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
-              <span>100% free for everyone</span>
+        <div>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#8A8F98] mb-5 sm:mb-6">
+            Web pilot
+          </p>
+          <h2 className="text-3xl sm:text-5xl font-medium text-white tracking-tight leading-[1.1] max-w-3xl text-balance">
+            972 people tried it on the web. Half of them came back every day.
+          </h2>
+          <p className="mt-5 text-sm sm:text-base text-[#8A8F98] max-w-xl leading-relaxed text-pretty">
+            Now we are building the mobile app, with the same plain-English answers.
+          </p>
+
+          <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 border-t border-white/10 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
+            <div className="py-7 sm:py-9 sm:pr-10">
+              <p className="text-5xl sm:text-6xl font-medium text-white tracking-tight">972</p>
+              <p className="mt-2 text-sm text-[#8A8F98]">people in the web pilot</p>
             </div>
-            <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight text-balance">
-              No subscriptions. No hidden costs.
-            </h3>
-            <p className="text-xs sm:text-sm text-[#8A8F98] max-w-xl leading-relaxed text-pretty">
-              Every feature is included for free: automatic spending categories, safe to spend calculations, recurring bills detection, and instant answers in plain English.
-            </p>
+            <div className="py-7 sm:py-9 sm:px-10">
+              <p className="text-5xl sm:text-6xl font-medium text-emerald-400 tracking-tight">51%</p>
+              <p className="mt-2 text-sm text-[#8A8F98]">used it every day (about 496 people)</p>
+            </div>
+            <div className="py-7 sm:py-9 sm:pl-10">
+              <p className="text-5xl sm:text-6xl font-medium text-white tracking-tight">₹0</p>
+              <p className="mt-2 text-sm text-[#8A8F98]">to use. Every feature is free, with no paid tier.</p>
+            </div>
           </div>
-
-          <button
-            type="button"
-            onClick={onOpenWaitlist}
-            className="w-full md:w-auto shrink-0 inline-flex items-center justify-center gap-2 h-11 px-6 rounded-full bg-white text-black hover:bg-zinc-200 text-sm font-semibold tracking-tight active:scale-[0.98] transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] cursor-pointer"
-          >
-            <span>Get free early access</span>
-            <span className="font-mono">→</span>
-          </button>
         </div>
 
         {/* ========================================================= */}
-        {/* SECTION 5: FREQUENTLY ASKED QUESTIONS */}
+        {/* FAQ: ruled list instead of boxed accordions */}
         {/* ========================================================= */}
-        <div>
-          <div className="flex items-center gap-2 mb-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
-            <span className="font-mono text-xs uppercase tracking-wider text-[#8A8F98]">
-              Common questions
-            </span>
-          </div>
-
-          <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-8 text-balance">
-            Frequently asked questions
+        <div className="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-8 md:gap-12">
+          <h2 className="text-3xl sm:text-4xl font-medium text-white tracking-tight">
+            Questions
           </h2>
 
-          <div className="space-y-3">
+          <div className="border-t border-white/10">
             {faqs.map((faq, index) => {
               const isOpen = activeFaq === index;
               return (
-                <div
-                  key={index}
-                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${
-                    isOpen
-                      ? "bg-[#1F1F1F] border-white/20 shadow-lg"
-                      : "bg-[#181818] border-white/[0.08] hover:border-white/[0.15]"
-                  }`}
-                >
+                <div key={index} className="border-b border-white/10">
                   <button
                     type="button"
                     onClick={() => setActiveFaq(isOpen ? null : index)}
-                    className="w-full flex items-center justify-between text-left p-5 sm:p-6 text-sm sm:text-base font-medium text-white hover:text-zinc-200 transition-colors cursor-pointer"
+                    aria-expanded={isOpen}
+                    className="w-full flex items-start justify-between gap-6 text-left py-5 sm:py-6 text-base sm:text-lg text-white hover:text-zinc-300 transition-colors cursor-pointer"
                   >
                     <span className="text-balance">{faq.q}</span>
-                    <span className="w-6 h-6 rounded-full bg-white/[0.06] flex items-center justify-center font-mono text-xs text-[#8A8F98] ml-4 shrink-0">
-                      {isOpen ? "−" : "+"}
+                    <span
+                      className={`text-[#8A8F98] text-xl leading-none mt-0.5 shrink-0 transition-transform duration-200 ${
+                        isOpen ? "rotate-45" : ""
+                      }`}
+                      aria-hidden="true"
+                    >
+                      +
                     </span>
                   </button>
                   {isOpen && (
-                    <div className="px-5 pb-5 sm:px-6 sm:pb-6 pt-0">
-                      <p className="text-xs sm:text-sm text-[#8A8F98] leading-relaxed border-t border-white/[0.06] pt-4 text-pretty">
-                        {faq.a}
-                      </p>
-                    </div>
+                    <p className="pb-6 -mt-1 text-sm sm:text-base text-[#8A8F98] leading-relaxed max-w-xl text-pretty">
+                      {faq.a}
+                    </p>
                   )}
                 </div>
               );
@@ -121,34 +108,27 @@ export default function TechnicalAndPricing({ onOpenWaitlist }: TechnicalAndPric
         </div>
 
         {/* ========================================================= */}
-        {/* SECTION 6: FINAL INVITATION CTA */}
+        {/* FINAL CTA: one ask, same label as the hero, honest claims */}
         {/* ========================================================= */}
-        <div className="rounded-3xl bg-[#181818] border border-white/[0.1] p-8 sm:p-14 text-center space-y-6 shadow-2xl">
-          <div className="w-12 h-12 mx-auto rounded-full bg-[#272727] border border-white/[0.1] flex items-center justify-center text-emerald-400">
-            <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-            </svg>
-          </div>
-
-          <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight text-balance">
-            Stop wondering where your money went
-          </h3>
-          <p className="text-xs sm:text-sm text-[#8A8F98] max-w-md mx-auto leading-relaxed text-pretty">
-            Join thousands of thoughtful spenders who talk with Setthi. Free forever on iOS and Android.
+        <div className="pt-16 sm:pt-24 border-t border-white/10">
+          <h2 className="text-4xl sm:text-6xl font-medium text-white tracking-tight leading-[1.05] max-w-3xl text-balance">
+            Know what&apos;s safe to spend before you spend it.
+          </h2>
+          <p className="mt-5 text-sm sm:text-base text-[#8A8F98] max-w-md leading-relaxed text-pretty">
+            The mobile app is coming to iOS and Android. It&apos;s free.
           </p>
-
-          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
             <button
               type="button"
               onClick={onOpenWaitlist}
-              className="inline-flex items-center justify-center gap-2 h-11 px-7 rounded-full bg-white text-black hover:bg-zinc-200 text-sm font-semibold tracking-tight active:scale-[0.98] transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 h-11 px-7 rounded-full bg-white text-black hover:bg-zinc-200 text-sm font-semibold tracking-tight active:scale-[0.98] transition-all duration-300 cursor-pointer"
             >
-              <span>Get free early access</span>
+              <span>Join waitlist</span>
               <span className="font-mono">→</span>
             </button>
             <Link
               href="/legal"
-              className="inline-flex items-center justify-center h-11 px-6 rounded-full border border-white/[0.1] hover:border-white/25 hover:bg-white/[0.04] text-xs sm:text-sm font-medium text-[#8A8F98] hover:text-white transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]"
+              className="text-sm text-[#8A8F98] hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-white/60 transition-colors"
             >
               Privacy and legal
             </Link>

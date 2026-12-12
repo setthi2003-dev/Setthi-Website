@@ -15,35 +15,35 @@ const FEATURE_STORIES: FeatureStory[] = [
   {
     id: "clarity",
     headline: "No bank speak.",
-    story: "Unlike confusing financial dashboards, Setthi speaks in clear, quiet words. Ask anything, anytime, like talking to a trusted friend.",
+    story: "Ask how much you spent on food last month and get a number in rupees, with dates. No charts to decode.",
     image: "/images/solace_feature_1.jpg",
     iconType: "diamond",
   },
   {
     id: "calm-mode",
     headline: "Money on calm mode.",
-    story: "Upcoming bills, rent, and essentials are safeguarded before you even look. Spend freely with zero mental arithmetic.",
+    story: "Rent, bills and subscriptions are set aside first, so the number you see is what you can actually spend.",
     image: "/images/solace_feature_2.jpg",
     iconType: "cluster",
   },
   {
     id: "unhurried",
     headline: "Always here, never rushed.",
-    story: "Whenever you wonder if you can afford it, Setthi is right there with instant, truthful answers. No hold music, no judgment.",
+    story: "Standing at the checkout wondering if you can afford it? Ask, and Setthi answers in seconds.",
     image: "/images/solace_feature_3.jpg",
     iconType: "constellation",
   },
   {
     id: "confidence",
-    headline: "Quiet confidence.",
-    story: "Your numbers stay strictly on your device. Zero spam, zero noise, and zero tracking—just pure financial solace.",
+    headline: "Your data stays yours.",
+    story: "Setthi can never move your money. Your records are never sold or used to train public AI models.",
     image: "/images/solace_feature_4.jpg",
     iconType: "ring",
   },
   {
     id: "harmony",
     headline: "Shared ease.",
-    story: "Whether planning together or checking a quick purchase, keep your household on the same calm page with zero tension.",
+    story: "Planning together? Everyone in the house sees the same numbers, so money talks start from facts.",
     image: "/images/solace_feature_5.jpg",
     iconType: "cluster",
   },
@@ -167,12 +167,9 @@ export default function SolaceFeaturesCarousel() {
 
       <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-12 relative z-10">
         {/* Section Header Tag matching Cleo's ▪ CLEO'S FEATURES */}
-        <div className="flex items-center gap-2 mb-8 sm:mb-14">
-          <span className="w-1.5 h-1.5 rounded-[1px] bg-[#6E4F38]" />
-          <span className="font-mono text-xs uppercase tracking-[0.22em] font-semibold text-[#6E4F38]">
-            Setthi&apos;s Features
-          </span>
-        </div>
+        <p className="mb-8 sm:mb-14 font-mono text-xs uppercase tracking-[0.2em] text-[#6E4F38]">
+          What Setthi does
+        </p>
 
         {/* 3D Curved Perspective Carousel Stage */}
         <div

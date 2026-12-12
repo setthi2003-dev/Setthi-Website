@@ -112,7 +112,7 @@ export default function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
           <form onSubmit={handleSubmit} className="pt-4 sm:pt-5 space-y-4">
             <div>
               <p className="text-xs sm:text-sm text-[#8A8F98] leading-relaxed mb-4 text-pretty">
-                Join thousands of people chatting with their money, cutting impulsive expenses, and knowing what is safe to spend. Completely free.
+                Be first to get the Setthi mobile app. Ask about your spending in plain English and see what is safe to spend. Free.
               </p>
 
               {error && (

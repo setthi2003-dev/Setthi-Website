@@ -3,9 +3,9 @@ import PitchDeckViewer from "@/components/PitchDeckViewer";
 import { FULL_DECK_CONFIG } from "@/lib/pitchDeckData";
 
 export const metadata: Metadata = {
-  title: "Setthi — Full Pitch Deck (11 Slides)",
+  title: "Setthi — Pre-Seed Pitch Deck (13 Slides)",
   description:
-    "Your money. Finally, answers. The personal finance assistant that speaks plain English. Comprehensive 11-Slide Pitch Deck.",
+    "Personal Finance AI. Ask one question. Get a clear picture of your money. 13-Slide Pre-Seed Pitch Deck.",
 };
 
 export default function FullPlanPage() {

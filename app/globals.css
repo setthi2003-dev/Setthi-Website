@@ -362,3 +362,10 @@ body {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Hero waitlist field: one-time light sweep when it opens */
+@keyframes hero-sheen {
+  from { transform: translateX(0); opacity: 0; }
+  20% { opacity: 1; }
+  to { transform: translateX(400%); opacity: 0; }
+}

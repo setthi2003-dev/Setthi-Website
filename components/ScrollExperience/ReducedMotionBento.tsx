@@ -174,7 +174,7 @@ export default function ReducedMotionBento({ onClaimAccess }: ReducedMotionBento
               Get Setthi free
             </h3>
             <p className="text-xs text-[#8A8F98] leading-relaxed mb-4 text-pretty">
-              Join thousands of people chatting with their money and staying on top of cashflow effortlessly.
+              972 people used Setthi in our web pilot. The mobile app is next.
             </p>
 
             <div className="space-y-1.5 mb-4">
@@ -184,11 +184,11 @@ export default function ReducedMotionBento({ onClaimAccess }: ReducedMotionBento
               </div>
               <div className="text-xs font-mono text-[#8A8F98] flex items-center gap-1.5">
                 <span className="text-emerald-400 font-bold">✓</span>
-                <span>Stays private on your phone</span>
+                <span>Never sold or shared</span>
               </div>
               <div className="text-xs font-mono text-[#8A8F98] flex items-center gap-1.5">
                 <span className="text-emerald-400 font-bold">✓</span>
-                <span>100% free forever • No ads</span>
+                <span>Free • No paid tier</span>
               </div>
             </div>
           </div>
@@ -199,7 +199,7 @@ export default function ReducedMotionBento({ onClaimAccess }: ReducedMotionBento
               onClick={onClaimAccess}
               className="w-full inline-flex items-center justify-center gap-2 h-11 px-5 rounded-full bg-white text-black hover:bg-zinc-200 text-xs font-semibold tracking-tight shadow-[0_4px_16px_rgba(255,255,255,0.2)] active:scale-[0.98] transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] cursor-pointer"
             >
-              <span>Get free early access</span>
+              <span>Join waitlist</span>
               <span className="font-mono">→</span>
             </button>
           </div>

@@ -34,7 +34,7 @@ export default function AiCompanionRive({
         const rive = new Rive({
           ...(buffer ? { buffer: buffer.slice(0) } : { src: "/ai_companion.riv" }),
           canvas: canvasRef.current,
-          stateMachines: ["State Machine 1"],
+          stateMachine: "State Machine 1",
           autoplay: true,
           layout: new Layout({
             fit: Fit.Contain,
